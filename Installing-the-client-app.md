@@ -33,6 +33,14 @@ is located, then set the executable bit for the file.
 chmod +x buster-client-setup-*
 ```
 
+Gatekeeper may prevent the installer from running,
+because it has not been notarized. Remove the quarantine attribute
+from the installer to bypass the Gatekeeper check.
+
+```shell
+sudo xattr -d com.apple.quarantine buster-client-setup-*
+```
+
 Run the installer by double-clicking on it in Finder,
 or execute it from Terminal.
 
