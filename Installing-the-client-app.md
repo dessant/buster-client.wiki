@@ -23,6 +23,9 @@ Run the installer by double-clicking on it, or execute it from the terminal.
 Follow the instructions from the browser window that appears
 to complete the installation.
 
+Mouse movements are not supported on Wayland, though the extension does switch
+to keyboard navigation if the solver button is activated with the keyboard.
+
 ## macOS
 
 The downloaded installer must be made executable before running it.
